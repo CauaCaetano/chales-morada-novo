@@ -30,7 +30,7 @@
 @media(prefers-reduced-motion:reduce){.casa *{transition:none!important}}
 
 /* Cenas grandes: a foto manda. Cor em --chao (fundo escuro), --luz (destaque) e --claro (fundo claro). */
-.casa{--sombra:linear-gradient(to top,rgb(var(--noite)/.86),rgb(var(--noite)/.55) 34%,rgb(var(--noite)/0) 76%);background:var(--claro)}
+.casa{--sombra:linear-gradient(to top,rgb(var(--noite)/.92),rgb(var(--noite)/.66) 36%,rgb(var(--noite)/.34) 54%,rgb(var(--noite)/0) 80%);background:var(--claro)}
 .casa :is(.n-dia,.n-abre,.n-nota,.n-cab,.n-par) :is(h1,h2){color:inherit}.n-txt p{font-size:clamp(18px,1.35vw,22px);line-height:1.5;max-width:46ch;margin-top:16px}.n-txt .bts,.n-txt .bt{margin-top:26px}.n-txt .bts .bt{margin-top:0}
 .n-dia{position:relative;height:calc(100svh - 38px);min-height:620px;overflow:clip;background:var(--chao);color:#fff}.n-fotos,.n-fotos img{position:absolute;inset:0;width:100%;height:100%}.n-fotos img{object-fit:cover;border-radius:0;will-change:opacity,transform}.n-fotos::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(var(--noite)/.62),rgb(var(--noite)/0) 24%),var(--sombra)}
 .n-pe{position:absolute;inset:auto 0 0;padding:0 var(--lado) clamp(24px,4svh,48px);display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,96px);align-items:end}.casa .n-nome h1{font-size:var(--h1,clamp(46px,7.4vw,132px));line-height:.96;text-wrap:balance}.n-nome>p{font-size:clamp(18px,1.5vw,24px);margin-top:16px;max-width:34ch}.n-nome .bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
