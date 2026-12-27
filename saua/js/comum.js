@@ -1,8 +1,3 @@
-const b = document.querySelector('.abre-menu'), topo = document.querySelector('.topo');
-const abre = v => { b.setAttribute('aria-expanded', v); topo.classList.toggle('aberto', v); b.textContent = v ? 'Fechar' : 'Menu'; };
-b.addEventListener('click', () => abre(b.getAttribute('aria-expanded') !== 'true'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && topo.classList.contains('aberto')) { abre(false); b.focus(); } });
-
 export const loja = { ...document.body.dataset };
 /** Chama uma função do servidor. Devolve sempre { ok, ... }, mesmo sem internet. */
 export async function servidor(funcao, dados) {
